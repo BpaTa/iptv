@@ -5,7 +5,6 @@
 46.32.176.50
 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com
 a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com
-aegis-cloudfront-1.tubi.video
 amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv
 amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv
 amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv
@@ -22,6 +21,7 @@ freem3u.xyz
 fs.uplink.kz
 jmp2.uk
 lds-timeline-rakuten.amagi.tv
+linear-796.frequency.stream
 live.15plusmg.ru
 moviesphereuk-samsunguk.amagi.tv
 r.eu.cdn-redge.media
