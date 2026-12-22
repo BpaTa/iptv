@@ -1,4 +1,3 @@
-111.88.7.92
 176.118.197.101
 31.148.48.15
 45.145.32.13
@@ -16,6 +15,7 @@ cdn-evacoder-tv.facecast.io
 cdn4.skygo.mn
 d2ah48mnofquik.cloudfront.net
 dash4.antik.sk
+edge02.cdn.omxx.net
 flussonic.linkintel.ru
 freem3u.xyz
 fs.uplink.kz
